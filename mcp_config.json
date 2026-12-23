@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "reduce-context-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/thiago/.gemini/config/plugins/reduce-context/server",
+        "run",
+        "main.py"
+      ]
+    }
+  }
+}

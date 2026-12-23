@@ -1,0 +1,11 @@
+{
+  "name": "reduce-context",
+  "displayName": "Reduce Context",
+  "description": "Comprime mensagens e prompts com NVIDIA Nemotron 550B (nvidia/nemotron-3-ultra-550b-a55b) mantendo o valor semântico para economizar tokens.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "Configure minha chave de API do Nemotron",
+    "Reduza o contexto desta mensagem antes de enviar para a IA",
+    "Comprima este prompt mantendo apenas os requisitos técnicos essenciais"
+  ]
+}
